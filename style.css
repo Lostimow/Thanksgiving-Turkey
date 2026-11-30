@@ -1,0 +1,41 @@
+/* Gather the autumn colors for our Thanksgiving turkey */
+:root {
+	--paper: #cfd5d5;
+	--ink: #050400;
+	--shadow: #2f2420;
+	--dark: #503430;
+	--brown: #8c5a3f;
+	--ochre: #b5743c;
+	--rust: #b6471b;
+	--copper: #af5c28;
+	--orange: #f2631f;
+	--amber: #e98a36;
+	--gold: #f8c43a;
+	--cream: #ffe0b6;
+	--wine: #612821;
+}
+
+body {
+	display: grid;
+	min-height: 100vh;
+	min-height: 100svh;
+	margin: 0;
+	place-items: center;
+	background: var(--paper);
+}
+
+/* Reserve the whole turkey so its head stays in place as Thanksgiving takes shape */
+.turkey {
+	width: 34em;
+	height: 36em;
+	font-size: min(2.7vw, 2.5vh);
+	font-size: min(2.7vw, 2.5svh);
+	/* Keep the autumn feathers crisp with whole CSS pixels */
+	font-size: max(1px, round(down, min(2.7vw, 2.5svh), 1px));
+}
+
+/* Paint each turkey row with hard color transitions */
+.turkey > div {
+	height: 1em;
+	background: linear-gradient(to right, var(--row));
+}
